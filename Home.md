@@ -30,6 +30,6 @@
 - Adesso, sotto la voce **Edge**, con il comando **Bridge** unire gli Edges dell'esagono con il box
 - Eliminare adesso la faccia esagonale, oppure estruderla verso il basso ed eliminarla poi, se vogliamo dare l'idea di una tubatura interna
 ![](https://raw.githubusercontent.com/puccesco/labmod17_ex3/master/img/tutorial/11.png)
-- A questo punto, agli Edges che necessitano spigolosità, assegnare un valore di **Crease** pari ad **1**
+- A questo punto, agli Edges che necessitano spigolosità assegnare un valore di **Crease** pari ad **1**
 - Applicare l'algoritmo di suddivisione (**Turbosmooth**) a **3** iterazioni per avere un risultato come da immagine
 ![](https://raw.githubusercontent.com/puccesco/labmod17_ex3/master/img/tutorial/12.png)
