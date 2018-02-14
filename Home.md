@@ -10,7 +10,7 @@
 ![](https://raw.githubusercontent.com/puccesco/labmod17_ex3/master/img/tutorial/3.png)
 - Con il comando **Extrude**, estrudere la faccia appena formatasi verso il basso, creando così la parte concava del lavabo 
 ![](https://raw.githubusercontent.com/puccesco/labmod17_ex3/master/img/tutorial/4.png)
-- Selezionare gli Edges del Ring ortogonale a quello precedente e, sempre con il comando **Connect**, creare due loop che definiranno le curvature del lavabo
+- Selezionare gli Edges del Ring ortogonale a quello precedente e, sempre con il comando **Connect**, creare due loop che definiranno i limiti delle curvature del lavabo
 - A questo punto, sotto la voce **Vertex** selezionare i vertici indicati nell'immagine, e trascinarli (verso la parte che avrà il rubinetto) di quanto interessato per la creazione del lavabo
 ![](https://raw.githubusercontent.com/puccesco/labmod17_ex3/master/img/tutorial/5.png)
 - Spostare anche gli altri vertici, indicati nell'immagine, di quanto ritenuto opportuno
